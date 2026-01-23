@@ -6,7 +6,7 @@ function Profile() {
       className="profilesection container-fluid py-5"
       id="Profile"
       style={{
-        background: "linear-gradient(135deg, #020024, #090979, #00d4ff)"
+        background: "linear-gradient(135deg, #020024, #05fffb, #00fff2)"
       }}
     >
       <div className="container text-center">
@@ -52,7 +52,7 @@ function Profile() {
           className="mx-auto"
           style={{
             maxWidth: "800px",
-            color: "#e0f2fe",
+            color: "#000000",
             fontSize: "1.05rem",
             lineHeight: "1.8"
           }}
